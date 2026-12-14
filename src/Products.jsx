@@ -1,7 +1,7 @@
 import { useDispatch } from "react-redux";
 import { addToCart } from "./features/cart/cartSlice";
 import { Link } from "react-router-dom";
-import products from "./data/products";
+import products from "../data/products";
 
 function Products() {
     const dispatch = useDispatch();
